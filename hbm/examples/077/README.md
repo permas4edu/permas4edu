@@ -1,3 +1,8 @@
+***
+[⬅️](../076/README.md "Previous example")
+[➡️](../README.md "Go up one directory level")
+***
+
 The example is adapted from a recent discussion on LinkedIn.
 
 $$ M \ddot u + C \dot u + K u + 
