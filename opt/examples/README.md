@@ -88,3 +88,6 @@
 [041](041/README.md) - [Comparative evaluation of optimization algorithms for truss shape design](https://doi.org/10.1108/EC-08-2025-0946)
 
 [042](042/README.md) - [Even more design constraints for parameter-free shape optimization](https://doi.org/10.1007/s00158-026-04409-4)
+
+[043](043/README.md) - [Large language models as knowledge-guided proposers for reliability-based
+design optimization of truss structures](https://doi.org/10.1016/j.advengsoft.2026.104344)
