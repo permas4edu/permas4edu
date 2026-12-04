@@ -13,3 +13,7 @@ design optimization of truss structures](https://doi.org/10.1016/j.advengsoft.20
 ### 120 Bar Dome Truss
 
 ![120bar_dome_truss](120bar_dome_truss.png)
+
+### 25 Bar Space Truss
+
+![25 bar space truss](25_bar_space_truss.png)
