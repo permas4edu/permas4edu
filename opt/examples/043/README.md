@@ -11,3 +11,5 @@ design optimization of truss structures](https://doi.org/10.1016/j.advengsoft.20
 ![Burro Creek Bridge](burro_creek_bridge.png)
 
 ### 120 Bar Dome Truss
+
+![120bar_dome_truss](120bar_dome_truss.png)
