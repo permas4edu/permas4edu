@@ -126,3 +126,5 @@
 [0060](0060/README.md) - [Modal Analysis of Rotor System Using Line Body Elements in ANSYS Workbench](https://doi.org/10.38124/ijisrt/26aug219)
 
 [0061](0061/README.md) - [Improved Craig–Bampton Method Implemented into Durability Analysis of Flexible Multibody Systems](https://doi.org/10.3390/act12020065)
+
+[0062](0062/README.md) - [Dynamic Modeling, Fault Response Analysis and Experimental Validation of a Double-Disk Double-Support Rotor–Bearing System](https://doi.org/10.32604/cmes.2026.089792)
