@@ -1,0 +1,506 @@
+$ENTER COMPONENT  NAME = DFLT_COMP  DOFTYPE = DISP MATH
+!------
+   $SITUATION  NAME = STEP_1
+      DFLT_COMP  CONSTRAINTS = C_STEP_1  SYSTEM = S_STEP_1  LOADING = L_STEP_1
+   $END SITUATION
+!
+   $SITUATION  NAME = STEP_2
+      DFLT_COMP  CONSTRAINTS = C_STEP_1  SYSTEM = S_STEP_2
+   $END SITUATION
+!
+   $SITUATION  NAME = STEP_3  PARENT = STEP_2
+      DFLT_COMP  SYSTEM = S_STEP_2  RESULTS = R_STEP_3
+   $END SITUATION
+!
+   $STRUCTURE
+!
+      $ESET NAME = ROTOR
+        SHAFT
+        DISK_1
+        DISK_2  
+!
+      $ELEMENT TYPE = BECOS
+                1          1          2
+                2          2          3
+                3          3          4
+                4          4          5
+                5          5          6
+                6          6          7
+                7          7          8
+                8          8          9
+                9          9         10
+               10         10         11
+               11         11         12
+               12         12         13
+               13         13         14
+               14         14         15
+               15         15         16
+               16         16         17
+               17         17         18
+               18         18         19
+               19         19         20
+               20         20         21
+               21         21         22
+               22         22         23
+               23         23         24
+               24         24         25
+               25         25         26
+               26         26         27
+               27         27         28
+               28         28         29
+               29         29         30
+               30         30         31
+               31         31         32
+               32         32         33
+               33         33         34
+               34         34         35
+               35         35         36
+               36         36         37
+!
+      $ELEMENT TYPE = MASS6 ESET = DISK_1
+         37  17
+!
+      $ELEMENT TYPE = MASS6 ESET = DISK_2
+         38  23 
+!
+      $ELEMENT TYPE = SPRING3 ESET = K_1
+         39   5  105  
+
+      $ELEMENT TYPE = SPRING3 ESET = K_2
+         40  30  130  
+!
+      $RSYS CART  FORM = ZX
+                1  0.000000E+00  0.000000E+00  0.000000E+00 :  1.000000E+02  0.000000E+00  0.000000E+00 :  0.000000E+00  0.000000E+00 -1.000000E+02
+!
+      $ELSYS RSYS
+       SHAFT         RSYS =          1  AXES =  1,  2
+!
+      $NSET NAME = SHAFT
+                1          2          3          4          5          6          7          8          9         10         11         12         13         14
+               15         16         17         18         19         20         21         22         23         24         25         26         27         28
+               29         30         31         32         33         34         35         36         37
+      $ESET NAME = CENTERLINE_TOTAL
+                1          2          3          4          5          6          7          8          9         10         11         12         13         14
+               15         16         17         18         19         20         21         22         23         24         25         26         27         28
+               29         30         31         32         33         34         35         36
+      $ESET NAME = LINE1
+                1
+      $ESET NAME = LINE2
+                2
+      $ESET NAME = LINE3
+                3
+      $ESET NAME = LINE4
+                4
+      $ESET NAME = LINE5
+                5
+      $ESET NAME = LINE6
+                6
+      $ESET NAME = LINE7
+                7
+      $ESET NAME = LINE8
+                8
+      $ESET NAME = LINE9
+                9
+      $ESET NAME = LINE10
+               10
+      $ESET NAME = LINE11
+               11
+      $ESET NAME = LINE12
+               12
+      $ESET NAME = LINE13
+               13
+      $ESET NAME = LINE14
+               14
+      $ESET NAME = LINE15
+               15
+      $ESET NAME = LINE16
+               16
+      $ESET NAME = LINE17
+               17
+      $ESET NAME = LINE18
+               18
+      $ESET NAME = LINE19
+               19
+      $ESET NAME = LINE20
+               20
+      $ESET NAME = LINE21
+               21
+      $ESET NAME = LINE22
+               22
+      $ESET NAME = LINE23
+               23
+      $ESET NAME = LINE24
+               24
+      $ESET NAME = LINE25
+               25
+      $ESET NAME = LINE26
+               26
+      $ESET NAME = LINE27
+               27
+      $ESET NAME = LINE28
+               28
+      $ESET NAME = LINE29
+               29
+      $ESET NAME = LINE30
+               30
+      $ESET NAME = LINE31
+               31
+      $ESET NAME = LINE32
+               32
+      $ESET NAME = LINE33
+               33
+      $ESET NAME = LINE34
+               34
+      $ESET NAME = LINE35
+               35
+      $ESET NAME = LINE36
+               36
+      $ESET NAME = SEGMENT_1
+                1
+      $ESET NAME = SEGMENT_2
+                2
+      $ESET NAME = SEGMENT_3
+                3
+      $ESET NAME = SEGMENT_4
+                4
+      $ESET NAME = SEGMENT_5
+                5
+      $ESET NAME = SEGMENT_6
+                6
+      $ESET NAME = SEGMENT_7
+                7
+      $ESET NAME = SEGMENT_8
+                8
+      $ESET NAME = SEGMENT_9
+                9
+      $ESET NAME = SEGMENT_10
+               10
+      $ESET NAME = SEGMENT_11
+               11
+      $ESET NAME = SEGMENT_12
+               12
+      $ESET NAME = SEGMENT_13
+               13
+      $ESET NAME = SEGMENT_14
+               14
+      $ESET NAME = SEGMENT_15
+               15
+      $ESET NAME = SEGMENT_16
+               16
+      $ESET NAME = SEGMENT_17
+               17
+      $ESET NAME = SEGMENT_18
+               18
+      $ESET NAME = SEGMENT_19
+               19
+      $ESET NAME = SEGMENT_20
+               20
+      $ESET NAME = SEGMENT_21
+               21
+      $ESET NAME = SEGMENT_22
+               22
+      $ESET NAME = SEGMENT_23
+               23
+      $ESET NAME = SEGMENT_24
+               24
+      $ESET NAME = SEGMENT_25
+               25
+      $ESET NAME = SEGMENT_26
+               26
+      $ESET NAME = SEGMENT_27
+               27
+      $ESET NAME = SEGMENT_28
+               28
+      $ESET NAME = SEGMENT_29
+               29
+      $ESET NAME = SEGMENT_30
+               30
+      $ESET NAME = SEGMENT_31
+               31
+      $ESET NAME = SEGMENT_32
+               32
+      $ESET NAME = SEGMENT_33
+               33
+      $ESET NAME = SEGMENT_34
+               34
+      $ESET NAME = SEGMENT_35
+               35
+      $ESET NAME = SEGMENT_36
+               36
+      $ESET NAME = SHAFT
+                1          2          3          4          5          6          7          8          9         10         11         12         13         14
+               15         16         17         18         19         20         21         22         23         24         25         26         27         28
+               29         30         31         32         33         34         35         36
+!
+      $NSET NAME = GROUND
+          105  130
+!
+      $COOR
+                1  0.000000E+00  0.000000E+00  0.000000E+00
+                2  1.200000E+01  0.000000E+00  0.000000E+00
+                3  2.400000E+01  0.000000E+00  0.000000E+00
+                4  4.200000E+01  0.000000E+00  0.000000E+00
+                5  5.200000E+01  0.000000E+00  0.000000E+00
+                6  6.200000E+01  0.000000E+00  0.000000E+00
+                7  8.000000E+01  0.000000E+00  0.000000E+00
+                8  9.600000E+01  0.000000E+00  0.000000E+00
+                9  1.150000E+02  0.000000E+00  0.000000E+00
+               10  1.340000E+02  0.000000E+00  0.000000E+00
+               11  1.530000E+02  0.000000E+00  0.000000E+00
+               12  1.720000E+02  0.000000E+00  0.000000E+00
+               13  1.910000E+02  0.000000E+00  0.000000E+00
+               14  2.100000E+02  0.000000E+00  0.000000E+00
+               15  2.290000E+02  0.000000E+00  0.000000E+00
+               16  2.480000E+02  0.000000E+00  0.000000E+00
+               17  2.660000E+02  0.000000E+00  0.000000E+00
+               18  2.840000E+02  0.000000E+00  0.000000E+00
+               19  3.000000E+02  0.000000E+00  0.000000E+00
+               20  3.160000E+02  0.000000E+00  0.000000E+00
+               21  3.320000E+02  0.000000E+00  0.000000E+00
+               22  3.490000E+02  0.000000E+00  0.000000E+00
+               23  3.610000E+02  0.000000E+00  0.000000E+00
+               24  3.730000E+02  0.000000E+00  0.000000E+00
+               25  3.860000E+02  0.000000E+00  0.000000E+00
+               26  3.990000E+02  0.000000E+00  0.000000E+00
+               27  4.110000E+02  0.000000E+00  0.000000E+00
+               28  4.240000E+02  0.000000E+00  0.000000E+00
+               29  4.420000E+02  0.000000E+00  0.000000E+00
+               30  4.520000E+02  0.000000E+00  0.000000E+00
+               31  4.620000E+02  0.000000E+00  0.000000E+00
+               32  4.810000E+02  0.000000E+00  0.000000E+00
+               33  5.030000E+02  0.000000E+00  0.000000E+00
+               34  5.210000E+02  0.000000E+00  0.000000E+00
+               35  5.390000E+02  0.000000E+00  0.000000E+00
+               36  5.570000E+02  0.000000E+00  0.000000E+00
+               37  5.750000E+02  0.000000E+00  0.000000E+00
+              105  5.200000E+01  0.000000E+00  0.000000E+00
+              130  4.520000E+02  0.000000E+00  0.000000E+00
+!
+      $PART  NAME = LINE1
+       LINE1
+      $PART  NAME = LINE2
+       LINE2
+      $PART  NAME = LINE3
+       LINE3
+      $PART  NAME = LINE4
+       LINE4
+      $PART  NAME = LINE5
+       LINE5
+      $PART  NAME = LINE6
+       LINE6
+      $PART  NAME = LINE7
+       LINE7
+      $PART  NAME = LINE8
+       LINE8
+      $PART  NAME = LINE9
+       LINE9
+      $PART  NAME = LINE10
+       LINE10
+      $PART  NAME = LINE11
+       LINE11
+      $PART  NAME = LINE12
+       LINE12
+      $PART  NAME = LINE13
+       LINE13
+      $PART  NAME = LINE14
+       LINE14
+      $PART  NAME = LINE15
+       LINE15
+      $PART  NAME = LINE16
+       LINE16
+      $PART  NAME = LINE17
+       LINE17
+      $PART  NAME = LINE18
+       LINE18
+      $PART  NAME = LINE19
+       LINE19
+      $PART  NAME = LINE20
+       LINE20
+      $PART  NAME = LINE21
+       LINE21
+      $PART  NAME = LINE22
+       LINE22
+      $PART  NAME = LINE23
+       LINE23
+      $PART  NAME = LINE24
+       LINE24
+      $PART  NAME = LINE25
+       LINE25
+      $PART  NAME = LINE26
+       LINE26
+      $PART  NAME = LINE27
+       LINE27
+      $PART  NAME = LINE28
+       LINE28
+      $PART  NAME = LINE29
+       LINE29
+      $PART  NAME = LINE30
+       LINE30
+      $PART  NAME = LINE31
+       LINE31
+      $PART  NAME = LINE32
+       LINE32
+      $PART  NAME = LINE33
+       LINE33
+      $PART  NAME = LINE34
+       LINE34
+      $PART  NAME = LINE35
+       LINE35
+      $PART  NAME = LINE36
+       LINE36
+!
+   $END STRUCTURE
+!------
+   $SYSTEM  NAME = S_STEP_1
+!
+      $GEODAT MASS CONT = MASS
+       GD_DISK_1  8.7E-3 8.7E-3 8.7E-3 0.0268E+03 0.0134E+03 0.0134E+03
+       GD_DISK_2  2.5E-3 2.5E-3 2.5E-3 0.0030E+03 0.0015E+03 0.0015E+03
+!
+!     Radial stiffness 
+!
+      $GEODAT SPRING CONT = STIFF
+       GD_K_1  0.0  0.49E+04 0.49E+04  
+       GD_K_2  0.0  1.00E+05 1.00E+05
+!
+      $GEODAT BEAM      CONT = SECTTYPE SECTDIM
+       GD_LINE_1             2 :  2.100000E+01  7.000000E+00
+       GD_LINE_2             2 :  2.100000E+01  7.000000E+00
+       GD_LINE_3             2 :  2.200000E+01  7.500000E+00
+       GD_LINE_4             2 :  2.300000E+01  8.000000E+00
+       GD_LINE_5             2 :  2.300000E+01  8.000000E+00
+!
+       GD_LINE_6             4 :  2.300000E+01   
+       GD_LINE_7             4 :  2.400000E+01  
+       GD_LINE_8             4 :  2.400000E+01  
+       GD_LINE_9             4 :  2.400000E+01  
+       GD_LINE_10            4 :  2.400000E+01  
+       GD_LINE_11            4 :  2.400000E+01  
+       GD_LINE_12            4 :  2.400000E+01  
+       GD_LINE_13            4 :  2.400000E+01  
+       GD_LINE_14            4 :  2.400000E+01  
+       GD_LINE_15            4 :  2.400000E+01  
+       GD_LINE_16            4 :  2.400000E+01  
+       GD_LINE_17            4 :  2.400000E+01  
+       GD_LINE_18            4 :  2.400000E+01      
+       GD_LINE_19            4 :  2.400000E+01      
+       GD_LINE_20            4 :  2.400000E+01      
+       GD_LINE_21            4 :  2.400000E+01      
+       GD_LINE_22            4 :  2.400000E+01      
+       GD_LINE_23            4 :  2.400000E+01      
+       GD_LINE_24            4 :  2.400000E+01      
+       GD_LINE_25            4 :  2.400000E+01      
+       GD_LINE_26            4 :  2.400000E+01      
+       GD_LINE_27            4 :  2.400000E+01      
+       GD_LINE_28            4 :  2.000000E+01      
+       GD_LINE_29            4 :  2.000000E+01      
+       GD_LINE_30            4 :  2.000000E+01      
+       GD_LINE_31            4 :  2.000000E+01      
+       GD_LINE_32            4 :  1.800000E+01      
+       GD_LINE_33            4 :  1.400000E+01      
+       GD_LINE_34            4 :  1.400000E+01      
+       GD_LINE_35            4 :  1.400000E+01      
+       GD_LINE_36            4 :  1.400000E+01      
+
+!
+      $ELPROP
+       LINE1         GEODAT = GD_LINE_1     MATERIAL = STEEL
+       LINE2         GEODAT = GD_LINE_2     MATERIAL = STEEL
+       LINE3         GEODAT = GD_LINE_3     MATERIAL = STEEL
+       LINE4         GEODAT = GD_LINE_4     MATERIAL = STEEL
+       LINE5         GEODAT = GD_LINE_5     MATERIAL = STEEL
+       LINE6         GEODAT = GD_LINE_6     MATERIAL = STEEL
+       LINE7         GEODAT = GD_LINE_7     MATERIAL = STEEL
+       LINE8         GEODAT = GD_LINE_8     MATERIAL = STEEL
+       LINE9         GEODAT = GD_LINE_9     MATERIAL = STEEL
+       LINE10        GEODAT = GD_LINE_10     MATERIAL = STEEL
+       LINE11        GEODAT = GD_LINE_11     MATERIAL = STEEL
+       LINE12        GEODAT = GD_LINE_12     MATERIAL = STEEL
+       LINE13        GEODAT = GD_LINE_13     MATERIAL = STEEL
+       LINE14        GEODAT = GD_LINE_14     MATERIAL = STEEL
+       LINE15        GEODAT = GD_LINE_15     MATERIAL = STEEL
+       LINE16        GEODAT = GD_LINE_16     MATERIAL = STEEL
+       LINE17        GEODAT = GD_LINE_17     MATERIAL = STEEL
+       LINE18        GEODAT = GD_LINE_18     MATERIAL = STEEL
+       LINE19        GEODAT = GD_LINE_19     MATERIAL = STEEL
+       LINE20        GEODAT = GD_LINE_20     MATERIAL = STEEL
+       LINE21        GEODAT = GD_LINE_21     MATERIAL = STEEL
+       LINE22        GEODAT = GD_LINE_22     MATERIAL = STEEL
+       LINE23        GEODAT = GD_LINE_23     MATERIAL = STEEL
+       LINE24        GEODAT = GD_LINE_24     MATERIAL = STEEL
+       LINE25        GEODAT = GD_LINE_25     MATERIAL = STEEL
+       LINE26        GEODAT = GD_LINE_26     MATERIAL = STEEL
+       LINE27        GEODAT = GD_LINE_27     MATERIAL = STEEL
+       LINE28        GEODAT = GD_LINE_28     MATERIAL = STEEL
+       LINE29        GEODAT = GD_LINE_29     MATERIAL = STEEL
+       LINE30        GEODAT = GD_LINE_30     MATERIAL = STEEL
+       LINE31        GEODAT = GD_LINE_31     MATERIAL = STEEL
+       LINE32        GEODAT = GD_LINE_32     MATERIAL = STEEL
+       LINE33        GEODAT = GD_LINE_33     MATERIAL = STEEL
+       LINE34        GEODAT = GD_LINE_34     MATERIAL = STEEL
+       LINE35        GEODAT = GD_LINE_35     MATERIAL = STEEL
+       LINE36        GEODAT = GD_LINE_36     MATERIAL = STEEL
+!
+       DISK_1        GEODAT = GD_DISK_1
+       DISK_2        GEODAT = GD_DISK_2
+!
+       K_1           GEODAT = GD_K_1
+       K_2           GEODAT = GD_K_2  
+!
+   $END SYSTEM
+!------
+   $SYSTEM NAME = S_STEP_2
+
+       $INSERT VARIANT
+          S_STEP_1
+
+       $ELSTATE LOAD
+          SITUATION = STEP_1  LPAT = 1
+
+       $ADDMATRIX
+          GEOSTIFF
+          CONVSTIFF
+          GYRO
+   
+   $END SYSTEM
+!------
+   $CONSTRAINTS  NAME = C_STEP_1
+!
+      $SUPPRESS  DOFS = 1,4  DOFTYPE = DISP
+       SHAFT
+
+      $SUPPRESS DOFS = 1,2,3
+        GROUND
+!
+   $END CONSTRAINTS
+!------
+   $LOADING  NAME = L_STEP_1
+! 
+     $INERTIA ROTATION LPAT = 1
+        ROTOR 0.0 0.0 0.0  100.0 0.0 0.0   10.0
+!
+   $END LOADING
+!------
+   $RESULTS NAME = R_STEP_3
+ 
+       $ROTSPEED PRIMARY = EQUI XTYPE = CPS
+          0.0  400.0 1.0
+ 
+   $END RESULTS
+$EXIT COMPONENT
+!------------------------------------
+$ENTER MATERIAL
+!------
+   $MATERIAL  NAME = STEEL  TYPE = ISO
+!
+      $ELASTIC  GENERAL  INPUT = DATA
+        2.100000E+05  3.000000E-01
+!
+      $DENSITY  GENERAL  INPUT = DATA
+        7.850000E-09
+!
+   $END MATERIAL
+!------
+$EXIT MATERIAL
+!------------------------------------
+$FIN
