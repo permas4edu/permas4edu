@@ -156,3 +156,7 @@
 [075](075/README.md) - [Continuation-Enhanced Harmonic Balance Method for Nonlinear Dynamics in Rotating Machinery](https://doi.org/10.1155/vib/2429386)
 
 [076](076/README.md) - [Bridging nonlinear identification and industrial practice: NFR-ID with standard frequency-domain testing](https://doi.org/10.1007/s11071-026-13131-1)
+
+[077](077/README.md) - Discussion on LinkedIn
+
+[078](078/README.md) - [Efficient and robust identification, localization, and tracking of bifurcations of periodic solutions in nonlinear dynamical systems](https://doi.org/10.1016/j.ijnonlinmec.2026.105479)
