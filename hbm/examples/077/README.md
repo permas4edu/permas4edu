@@ -1,6 +1,6 @@
 ***
 [⬅️](../076/README.md "Previous example")
-[➡️](../README.md "Go up one directory level")
+[➡️](../078/README.md "Next example")
 ***
 
 The example is adapted from a recent discussion on LinkedIn.
