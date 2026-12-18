@@ -91,3 +91,5 @@
 
 [043](043/README.md) - [Large language models as knowledge-guided proposers for reliability-based
 design optimization of truss structures](https://doi.org/10.1016/j.advengsoft.2026.104344)
+
+[044](044/README.md) - [Engineering features in free-form shape optimization using morphological operators](https://doi.org/10.1007/s00158-026-04367-x)
