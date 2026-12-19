@@ -263,3 +263,5 @@ Modal Behaviour of a Spur Planetary Geared Rotor System](https://www.researchgat
 [128](128/README.md) - [Analytical modal analysis of lumped stiffness-mass structures via a recursive static solution](https://doi.org/10.1098/rspa.2026.0701)
 
 [129](129/README.md) - [Redundancy control in sensor placement for modal testing](https://doi.org/10.1016/j.jsv.2026.120236)
+
+[130](130/README.md) - [Vibration-Based Stress Estimation via Experimental-Subspace Modal Expansion](https://doi.org/10.3390/app162412473)
