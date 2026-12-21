@@ -151,4 +151,4 @@
 
 [072](072/README.md) - [A pole-residue polynomial-chaos neural network for stochastic frequency response of MDOF systems](https://doi.org/10.1007/s00466-026-02877-5)
 
-[073](073/README.md) - 
+[073](073/README.md) - [Mechanically structured second-order modal identification from measured frequency response functions](https://doi.org/10.1016/j.ymssp.2026.115364)
