@@ -1,0 +1,28 @@
+$ENTER COMPONENT  NAME = DFLT_COMP  DOFTYPE = DISP MATH
+!------
+   $STRUCTURE
+!
+      $ELEMENT TYPE = CA1ZERF3
+            10117      10474
+!
+      $ESET NAME = CAZERF
+            10117
+!
+      $PART  NAME = CAZERF
+       CAZERF
+!
+   $END STRUCTURE
+!------
+   $SYSTEM  NAME = S_STEP_1
+!
+      $GEODAT ZEROFORC  CONT = STIFF
+       GD_CAZERF     1.000000E+01  1.000000E+01
+!
+      $ELPROP
+       CAZERF        GEODAT = GD_CAZERF
+!
+   $END SYSTEM
+!------
+$EXIT COMPONENT
+!------------------------------------
+$FIN
